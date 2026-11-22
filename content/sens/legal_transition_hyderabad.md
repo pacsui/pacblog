@@ -166,7 +166,7 @@ Portal synced via Passport and PAN.
 
 ### Passport [ ⌼ ⌺ ⌽* ]
 
-> Current status - Awaiting Police Verification confirmation
+> Done - 13 days
 
 [Updating Gender on Passport - AfterTheSilence](https://afterthesilence.org/blogs/how-to-update-your-name-and-gender-marker-on-your-indian-passport)
 
@@ -261,6 +261,8 @@ Paid a bribe of INR 700, he said he'll get back to me once he verifies the docum
 
 Got my gender updated passport with `F` on 10th Nov.
 1 week for entire process, 5 days for passport to be printed.
+
+<img width="1466" height="1746" alt="image" src="https://github.com/user-attachments/assets/dd293a84-28b5-470c-9364-6ff66f2a48d9" />
 
 This was a weird process for me since most people I've spoken to in Hyderabad has mentioned that TG Cards were not being accepted, B/L Orchiectomy surgery being denied at the APO cabin, While I was not asked for TG Card or anything.
 
