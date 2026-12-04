@@ -17,5 +17,5 @@ inspired from ʕ´•ᴥ•`ʔσ  https://nownownow.com
 
 Office Annual Party!!!!! mayhaps first girl-moding in office.
 
-<img width="1176" height="1566" alt="image" src="https://github.com/user-attachments/assets/e034ba2d-aaa0-431f-9755-979b4aaf81e9" />
+<img width="100%" alt="pacsui in red and black" src="https://github.com/user-attachments/assets/e034ba2d-aaa0-431f-9755-979b4aaf81e9" />
 
