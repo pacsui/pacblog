@@ -13,14 +13,9 @@ Well, Since I no longer have a /about page, /now is where I yap about what I've 
 inspired from ʕ´•ᴥ•`ʔσ  https://nownownow.com
 </details>
 
-> _Updated on 7th November 2026_
+> _Updated on 3rd December 2026_
 
-Had my passport appointment for reissue, Dad outing me caused a mini panic.
+Office Annual Party!!!!! mayhaps first girl-moding in office.
 
-Trying out my friend's glasses (and wearing a kurti to office).
-
-So many things to do omg!
-
-![slimglasses](https://github.com/user-attachments/assets/7a881716-198f-46e8-8ee3-80b800e2df5f)
-
+<img width="1176" height="1566" alt="image" src="https://github.com/user-attachments/assets/e034ba2d-aaa0-431f-9755-979b4aaf81e9" />
 
