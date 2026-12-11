@@ -15,7 +15,30 @@ This is my POV of legal documents update process from Male to Female. I am curre
 
 I am still unsure on the name to pick, If you have a suggestion you can drop it here - [Pacsui's Name suggestion](https://name.polls.pacsui.me/)
 
-Most Likely going with Expansion of `D`, as `N P Dina`
+Most Likely going with Expansion of `D`, as `N P Denisha`
+
+## Table of Contents
+
+- [How to get](#how-to-get)
+  - [⌼ Gender Incongruence Certificate](#-gender-incongruence-certificate)
+  - [⌺ HRT Certificate & HRT Prescription](#-hrt-certificate--hrt-prescription)
+  - [⌽ Transgender ID Card and Certificate](#-transgender-id-card-and-certificate)
+- [Documents Updating](#documents-updating)
+  - [Aadhar](#aadhar)
+    - [First Appointment - 21st March 2026](#first-appointment---21st-march-2026)
+    - [Second Appointment - 17th Sept 2026](#second-appointment---17th-sept-2026)
+  - [PAN [ ⌼ ⌽ ]](#pan)
+  - [Voter ID](#voter-id)
+  - [UAN](#uan)
+  - [Passport [ ⌼ ⌺ ⌽* ]](#passport)
+    - [Appointment - 3rd Nov 2026](#appointment---3rd-nov-2026)
+      - [Token Counter](#token-counter)
+      - [Counter A](#counter-a)
+      - [Counter B](#counter-b)
+      - [Counter C](#counter-c)
+    - [Police Verification - 6th Nov 2026](#police-verification---6th-nov-2026)
+  - [Birth Certificate [?]](#birth-certificate)
+
 
 ## Documents I have
 
@@ -23,7 +46,6 @@ Most Likely going with Expansion of `D`, as `N P Dina`
 - ⌺ HRT Certificate
 - ⍚ HRT Prescription
 - ⌽ Transgender ID Card and Certificate (Section 7) Under 2019 law.
-
 
 ## Update Order
 
@@ -38,6 +60,8 @@ Most Likely going with Expansion of `D`, as `N P Dina`
 - [ ] CBSE** (Awaiting Gazette)
 - [ ] JNTUH** (Awaiting Gazette)
 - [ ] Birth Certificate*** (Awaiting Gazette)
+
+> Update 11-12-2026 ; Applying for name change central gazette
 
 ---
 
@@ -212,7 +236,6 @@ They said TG Card is not required to be scanned and to come back if Counter C re
 
 <br>
 
-
 #### Counter B
 
 They validated my Aadhar, PAN, asked why I am applying new passport when its under validity, mentioned its demographic update.
@@ -262,7 +285,7 @@ Paid a bribe of INR 700, he said he'll get back to me once he verifies the docum
 Got my gender updated passport with `F` on 10th Nov.
 1 week for entire process, 5 days for passport to be printed.
 
-<img width="1466" height="1746" alt="image" src="https://github.com/user-attachments/assets/dd293a84-28b5-470c-9364-6ff66f2a48d9" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/dd293a84-28b5-470c-9364-6ff66f2a48d9" />
 
 This was a weird process for me since most people I've spoken to in Hyderabad has mentioned that TG Cards were not being accepted, B/L Orchiectomy surgery being denied at the APO cabin, While I was not asked for TG Card or anything.
 
