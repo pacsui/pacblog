@@ -13,24 +13,16 @@ Well, Since I no longer have a /about page, /now is where I yap about what I've 
 inspired from ʕ´•ᴥ•`ʔσ  https://nownownow.com
 </details>
 
-> _Updated on 13th December 2026_
+> _Updated on 29th December 2026_
 
-I went to an Orchestral Qawwali for the first time, by Abi Sampa and Rushil!!
-It was soo serene omg!!
+The year's coming to an end omg!
+I sold my old phone (pixel 8) and got a samsung s24U. I kinda do regret selling it as it has alot of memories attached to it.
 
-<img width="100%" alt="pacsui-selfie-ing" src="https://github.com/user-attachments/assets/4dca479f-98df-440a-809a-a1db19d9d1dc" />
+Apart from that my mental health is not doing great, paired with parents constantly stating I'm going against nature by taking medication. I wonder.. is living miserable but safe worth it compared to happy and... idk anxious?
 
-<br>
 
-{{< youtube -VCkxUJKrIE >}}
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e4e15664-036e-46ef-802a-09c67251eeef"/>
 
-<br>
 
-<iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="150" style="width:100%;max-width:660px;overflow:hidden;background:transparent;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/in/album/dam-dam-karo-fareed-live-at-birmingham-symphony-hall/1765369766?i=1765369781"></iframe>
-
-<br>
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b4e60e52-792a-4c10-a0cb-d22d9e27e7a3" />
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ceccb5ab-b292-4eb9-9ab2-19d773d43ad6" />
+<iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="150" style="width:100%;max-width:660px;overflow:hidden;background:transparent;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/in/album/wishing-well/6769934903?i=6769934909"></iframe>
 
