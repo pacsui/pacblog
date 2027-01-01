@@ -13,16 +13,14 @@ Well, Since I no longer have a /about page, /now is where I yap about what I've 
 inspired from ʕ´•ᴥ•`ʔσ  https://nownownow.com
 </details>
 
-> _Updated on 29th December 2026_
+> _Updated on 1st January 2027_
 
-The year's coming to an end omg!
-I sold my old phone (pixel 8) and got a samsung s24U. I kinda do regret selling it as it has alot of memories attached to it.
+Happy new year 2027!!!
 
-Apart from that my mental health is not doing great, paired with parents constantly stating I'm going against nature by taking medication. I wonder.. is living miserable but safe worth it compared to happy and... idk anxious?
+I sneaked out to terrace again in fem outfit.. although i feel very dysphoric wearing womenly clothing since I feel like a man.
 
+Surprised I'm actually here to see 2027 after all the things mom has told me about myself, her worsening my mental health and willingness to continue existing to see 2028.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e4e15664-036e-46ef-802a-09c67251eeef"/>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2bbe1982-a1f4-4009-bf21-c059756cac66" />
 
-
-<iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="150" style="width:100%;max-width:660px;overflow:hidden;background:transparent;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/in/album/wishing-well/6769934903?i=6769934909"></iframe>
-
+<iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="150" style="width:100%;max-width:660px;overflow:hidden;background:transparent;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/in/album/alive-x-starbright-feat-runn-trella-between-broken/1700845752?i=1700846100"></iframe>
