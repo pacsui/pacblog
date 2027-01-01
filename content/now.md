@@ -17,9 +17,22 @@ inspired from ʕ´•ᴥ•`ʔσ  https://nownownow.com
 
 Happy new year 2027!!!
 
-I sneaked out to terrace again in fem outfit.. although i feel very dysphoric wearing womenly clothing since I feel like a man.
+I sneaked out to terrace again in fem outfit.. although its dysphoric that they fit me like man lol. 
 
-Surprised I'm actually here to see 2027 after all the things mom has told me about myself, her worsening my mental health and willingness to continue existing to see 2028.
+19 months on HRT!! I got legal gender changed in few of my documents this past year which is a win for me,
+
+Hopefully 2027 will be an amazing year with finally finishing alot of things I've planned for.
+
+<details>
+<summary><i>Sensitive</i></summary>
+Despite having parents consistently telling me I'm making a mistake... and I'm a mistake.. a curse who is cursing everyone in family. Sucking everyone's happiness to be happy. 
+  
+Idk being on lifelong medication scared of being criminalised, losing access to medication that keeps me mentally sane. Fighting parents who claim they're supportive but bitch about me.
+
+Surprised I'm actually here to see 2027 after all the things mom has told me, which is seriously worsening my mental health and willingness to continue existing to see 2028.
+
+Sometimes I wonder how happy they'll be, or as others have put it.. I just might be too autistic.
+</details>
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2bbe1982-a1f4-4009-bf21-c059756cac66" />
 
